@@ -1,0 +1,39 @@
+package com.tecsup.spring_boot_segurity.domain.entities;
+
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "curso")
+public class Curso {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(name = "vchCurNombre", nullable = false, length = 100)
+    private String nombre;
+
+    @Column(name = "intCurCreditos", nullable = false)
+    private int creditos;
+
+    // Constructor vacío (requerido por JPA)
+    public Curso() {
+    }
+
+    // Constructor opcional
+    public Curso(String nombre, int creditos) {
+        this.nombre = nombre;
+        this.creditos = creditos;
+    }
+
+    // Getters y Setters
+    public Long getId() { return id; }
+    public void setId(Long id) { this.id = id; }
+
+    public String getNombre() { return nombre; }
+    public void setNombre(String nombre) { this.nombre = nombre; }
+
+    public int getCreditos() { return creditos; }
+    public void setCreditos(int creditos) { this.creditos = creditos; }
+}

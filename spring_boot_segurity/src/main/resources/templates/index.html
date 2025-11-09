@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="#{text.index.titulo}">Clientes App</title>
+</head>
+<body>
+<h1 th:text="#{text.index.titulo}">Bienvenido</h1>
+
+<a th:text="#{text.menu.home}"></a> |
+<a th:text="#{text.menu.crear}"></a>
+
+<hr>
+<span th:text="#{text.locale.lang}"></span>:
+<a href="?lang=es" th:text="#{text.locale.es}"></a> |
+<a href="?lang=en" th:text="#{text.locale.en}"></a>
+</body>
+</html>
